@@ -1,0 +1,1 @@
+[Manifesto](https://github.com/adrianggc/-REDACTED-/wiki/Manifesto)
