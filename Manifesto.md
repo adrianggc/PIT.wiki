@@ -1,0 +1,3 @@
+This project is to make a 3D map for two to 4 players and to make it run on Quake like it is a map on the game.
+The level goal is to make the player never feel at a disadvantage, it is a close-quarters level with some elevation, but not a complete second level, so you can oversee the rest of the map from a high point of view. This is a 2 team map or a 4 player free for all map, it can be played both ways.
+The Setting of the map/level is in an abandoned dungeon, ravaged and filled with old stuff, The reason I chose this it's because I like these types of aesthetics in games and I wanted to make one myself.
