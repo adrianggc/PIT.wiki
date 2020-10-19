@@ -9,4 +9,16 @@ I finally got my idea of how the map is going to be and how it is going to be th
 
 I opened trenchbroom and started to create some drafts of the actual map, it's nothing yet but it is taking some kind of form little by little.
 
-Fast forward a couple of hours, decided to start creating just the layout of the map in unity because trenchbroom confuses me a little, but after I'm done with unity I will have and idea of how I really want the level to be.
+Fast forward a couple of hours, decided to start creating just the layout of the map in unity because trenchbroom confuses me a little, but after I'm done with unity I will have an idea of how I really want the level to be.
+
+###  **10/18/2020 CLEANED THE MAP OF ANY BUGS**
+
+I got in my forms some feedback that my map had some spots where you could get stuck on and the doors were too slim or short for the player to go through them, so I got that fixed, made the doors wider and the random spots where you could get stuck is not a problem anymore.
+
+###  **10/19/2020 POWER-UPS AND PICK-UPS**
+
+I started to place some power-ups and pick-ups through the map to make the player try and use different guns other than the original shotgun and also some health packs in the case the player needs a recovery for the next fight with someone.
+
+###  **10/19/2020 FEEDBACK 
+
+I let some of my friends played the map and got some feedback on it, I still need to improve a little bit more on the spawns and how you can get stuck in one of them, but the overall layout of the map they thought it was great, they said: "It's very good for a 4 player max if it is more than that you'll need a bigger map".
