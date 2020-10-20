@@ -19,6 +19,16 @@ I got in my forms some feedback that my map had some spots where you could get s
 
 I started to place some power-ups and pick-ups through the map to make the player try and use different guns other than the original shotgun and also some health packs in the case the player needs a recovery for the next fight with someone.
 
+
 ###  **10/19/2020 FEEDBACK 
 
 I let some of my friends played the map and got some feedback on it, I still need to improve a little bit more on the spawns and how you can get stuck in one of them, but the overall layout of the map they thought it was great, they said: "It's very good for a 4 player max if it is more than that you'll need a bigger map".
+
+### **10/20/2020 PHOTOS
+
+This is the progress now 
+![Screenshot (66)](https://user-images.githubusercontent.com/57197914/96625224-85601c80-12d3-11eb-88b7-654d5cb15167.png)
+![Screenshot (67)](https://user-images.githubusercontent.com/57197914/96625262-8f821b00-12d3-11eb-916d-cbf9ae82decd.png)
+This was before 
+![Screenshot (68)](https://user-images.githubusercontent.com/57197914/96625269-9315a200-12d3-11eb-8ef9-2161ebd38372.png)
+![Screenshot (69)](https://user-images.githubusercontent.com/57197914/96625290-990b8300-12d3-11eb-857c-c5aa3aaf4487.png)
