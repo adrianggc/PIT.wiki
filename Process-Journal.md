@@ -32,3 +32,15 @@ This is the progress now
 This was before 
 ![Screenshot (68)](https://user-images.githubusercontent.com/57197914/96625269-9315a200-12d3-11eb-8ef9-2161ebd38372.png)
 ![Screenshot (69)](https://user-images.githubusercontent.com/57197914/96625290-990b8300-12d3-11eb-857c-c5aa3aaf4487.png)
+
+### **10/26/2020 PLAYTEST AND FEEDBACK 2
+
+I plan on changing my map based on the feedback people have left me on my forms, on how the lava pit had some places where you could fall forever out of the map, and how the middle pickup was not as high reward as another one on the map by having such a high risk.
+
+###  **10/26/2020 TEXTURE AND LIGHTING 
+
+
+The feel I'm trying to give this map is a rusty and abandoned old dungeon, not very bright but not very dark either so it feels like something is still living there and it is still being used but you are not sure.
+
+### **10/28/2020 VIDEO WALKTHROUGH
+
