@@ -50,4 +50,4 @@ The feel I'm trying to give this map is a rusty and abandoned old dungeon, not v
 
 ### **10/28/2020 VIDEO WALKTHROUGH
 
-[Youtube thumbnail]https://youtu.be/Gw9-qqx4teQ
+[Youtube thumbnail](https://youtu.be/Gw9-qqx4teQ)
